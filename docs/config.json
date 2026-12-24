@@ -18,6 +18,30 @@
         }
       ],
       "articles": []
+    },
+    {
+      "name": "历史",
+      "path": "历史",
+      "subcategories": [
+        {
+          "name": "帝王本纪",
+          "path": "历史\\帝王本纪",
+          "subcategories": [],
+          "articles": [
+            {
+              "type": "html",
+              "title": "emperors-graph",
+              "path": "历史\\帝王本纪\\emperors-graph.html"
+            },
+            {
+              "type": "html",
+              "title": "emperors-reading",
+              "path": "历史\\帝王本纪\\emperors-reading.html"
+            }
+          ]
+        }
+      ],
+      "articles": []
     }
   ]
 }
